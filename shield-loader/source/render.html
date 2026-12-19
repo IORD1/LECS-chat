@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html><head><style>
+html,body{margin:0;background:#1f1f1f}
+.wrap{width:480px;height:480px;display:grid;place-items:center}
+.frame{position:relative;width:440px;aspect-ratio:1;container-type:inline-size}
+.bezel{position:absolute;left:0;right:0;top:calc(2/810*100%);aspect-ratio:810/806;overflow:hidden}
+.bezelImage{position:absolute;left:-1%;top:-1.41%;width:101.75%;height:102.3%;max-width:none}
+.notch{position:absolute;left:calc(326/810*100%);top:calc(16/810*100%);width:calc(145/810*100%);height:calc(32.5/810*100%)}
+.screen{position:absolute;left:calc(61/810*100%);top:calc(58/810*100%);width:calc(695/810*100%);height:calc(694/810*100%);border-radius:calc(95/810*100cqw);background:linear-gradient(to bottom,#4eb195,#109b8e)}
+.dot{position:absolute;left:0;top:0;width:calc(47/810*100%);height:calc(47/810*100%);transform-origin:center}
+</style></head><body><div class="wrap"><div class="frame" id="f">
+<div class="bezel"><img class="bezelImage" src="bezel.png"></div>
+<img class="notch" src="notch.svg"><div class="screen"></div>
+</div></div>
+<script src="anim.js"></script>
+<script>
+const f = document.getElementById('f');
+const t = Number(location.hash.slice(1) || 0);
+frameAt(t).forEach(d => {
+  const i = document.createElement('img');
+  i.className = 'dot'; i.src = 'dot.svg'; i.style.transform = toTransform(d);
+  f.appendChild(i);
+});
+</script></body></html>

@@ -1,0 +1,59 @@
+/* All sizes are fractions of the 810px Figma frame, so the mark scales freely. */
+.frame {
+  position: relative;
+  width: var(--shield-size, min(80vmin, 810px));
+  aspect-ratio: 1;
+  container-type: inline-size;
+}
+
+.bezel {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(2 / 810 * 100%);
+  aspect-ratio: 810 / 806;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bezelImage {
+  position: absolute;
+  left: -1%;
+  top: -1.41%;
+  width: 101.75%;
+  height: 102.3%;
+  max-width: none;
+}
+
+.notch {
+  position: absolute;
+  left: calc(326 / 810 * 100%);
+  top: calc(16 / 810 * 100%);
+  width: calc(145 / 810 * 100%);
+  height: calc(32.5 / 810 * 100%);
+}
+
+.screen {
+  position: absolute;
+  left: calc(61 / 810 * 100%);
+  top: calc(58 / 810 * 100%);
+  width: calc(695 / 810 * 100%);
+  height: calc(694 / 810 * 100%);
+  background: #52b599;
+  border-radius: calc(95 / 810 * 100cqw);
+}
+
+.dot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: calc(47 / 810 * 100%);
+  height: calc(47 / 810 * 100%);
+  transform-origin: center;
+  will-change: transform;
+}
+
+/* v2: teal screen fades top to bottom. */
+.screenGradient {
+  background: linear-gradient(to bottom, #4eb195, #109b8e);
+}
