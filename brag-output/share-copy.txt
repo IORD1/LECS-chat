@@ -1,0 +1,1 @@
+I owe you 50 for lunch. Someone edits it to 5000 in the database. My chat app catches it: every message is signed in your browser and checked by everyone who reads it. https://lecs-chat.web.app
