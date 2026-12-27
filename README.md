@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="939shots_so" src="https://github.com/user-attachments/assets/810998cb-25d5-481d-824b-0f750d5f2e8b" />
+<img alt="LECS-chat on three phones: the login screen, a chat with valid signatures, and a tampered message marked Invalid signature" src="docs/images/lecs-chat-screens.webp" />
 
 
 # LECS-chat
